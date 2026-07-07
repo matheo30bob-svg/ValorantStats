@@ -1,0 +1,170 @@
+body {
+    overflow-x: hidden;
+    overflow-y: hidden;
+    position: relative;
+    background-color: rgb(47, 46, 46);
+}
+
+#barre-nav {
+    margin: 0;
+    background-color: crimson;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 45px; 
+    width: 100%;      
+    
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px;
+}
+
+#logo_valo {
+    position: absolute;
+    left: 0.2px;
+}
+
+#accueil {
+    font-weight: 600;
+    font-size: large;
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+#titre {
+    position: relative;
+    top: 20px;
+    color: white;
+    text-align: center;
+}
+
+#main_content {
+    position: relative;
+}
+
+#ar {
+    position: absolute;
+    top: 10px;
+    color: white;
+}
+
+.fusis {
+    font-size: x-large;
+    color: white;
+}
+
+#vandal {
+    position: absolute;
+    top: 70px;
+}
+
+#phanthom {
+    position: absolute;
+    top: 140px;
+}
+
+#guard {
+    position: absolute;
+    top: 210px;
+}
+
+#pm {
+    position: relative;
+    text-align: center;
+    top: 36px;
+    color: white;
+    
+}
+
+.pm {
+    text-align: center;
+    font-size: x-large;
+    color: white;
+}
+
+#spectre {
+    position: relative;
+    top:40px;
+}
+
+#stinger {
+    position: relative;
+    top: 30px;
+}
+
+#pis {
+    color: white;
+    text-align: end;
+    position: relative;
+    bottom: 160px;
+    right: 185px;
+}
+
+.pistol {
+    text-align: end;
+    color: white;
+    font-size: x-large;
+}
+
+#clas {
+    color: white;
+    font-size: x-large;
+    position: relative;
+    left: 1240px;
+    bottom: 150px;
+}
+#short {
+    color: white;
+    font-size: x-large;
+    position: relative;
+    left: 1240px;
+    bottom: 150px;
+}
+
+#frenz {
+    color: white;
+    font-size: x-large;
+    position: relative;
+    left: 1240px;
+    bottom: 150px;
+}
+
+#ban {
+    color: white;
+    font-size: x-large;
+    position: relative;
+    left: 1240px;
+    bottom: 150px;
+}
+
+#gho {
+    color: white;
+    font-size: x-large;
+    position: relative;
+    left: 1240px;
+    bottom: 150px;
+}
+
+#sherf {
+    color: white;
+    font-size: x-large;
+    position: relative;
+    left: 1240px;
+    bottom: 150px;
+}
+
+#rectangle {
+    position: relative;
+    top: -380px;
+    height: 335px;
+    width: 920px;
+    border: solid 2px white;
+}
+
+#pack {
+    width: 919px;
+}

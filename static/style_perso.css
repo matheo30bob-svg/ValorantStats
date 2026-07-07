@@ -1,0 +1,134 @@
+html, body {
+    max-width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    position: relative;
+    background-color: rgb(47, 46, 46);
+}
+
+h1 {
+    color: white;
+    position: relative;
+    top: 20px;
+    text-align: center;
+}
+
+#barre {
+    z-index: 9999;
+    margin: 0;
+    background-color: crimson;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 45px;       
+    width: 100%; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#btn01 {
+    position: relative;
+    left: 16px;
+    text-decoration: none;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: large;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#image {
+    position: absolute;
+    left: 0.2px;
+}
+
+#duel {
+    position: relative;
+    top: 20px;
+}
+
+#dueliste {
+    color: white;
+}
+
+#texte_dueliste {
+    position: relative;
+    top: -50px;
+    font-size: large;
+    color: white;
+}
+
+#smokeur {
+    display: block;
+    height: 260px;
+    width: 237px;
+    position: relative;
+    left: 580px;
+    top: -670px;
+}
+
+#titre3 {
+    position: relative;
+    color: white;
+    top: -30px;
+    left: 570px;
+
+}
+
+#texte_omen {
+    font-size: large;
+    position: relative;
+    top: -650px;
+    left: 570px;
+    display: block;
+    color: white;
+}
+
+#sentinel {
+    position: relative;
+    top: -480px;
+    height: 260px;
+    width: 237px;
+}
+
+#titre4 {
+    position: relative;
+    top: -500px;
+    color: white;
+}
+
+#texte_sentinel {
+    position: relative;
+    top: -495px;
+    color: white;
+}
+
+#sage {
+    position: relative;
+    left: 640px;
+    top: -1015px;
+    height: 260px;
+    width: 247px;
+}
+
+#titre5 {
+    position: relative;
+    top: -1040px;
+    left: 640px;
+    color: white;
+}
+
+#initiateur {
+    position: relative;
+    top: -1040px;
+    left: 640px;
+    color: white;
+    font-size: large;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualite</title>
+     <link rel="stylesheet" href="{{url_for('static', filename='actu.css')}}">
+</head>
+<body>
+    <div id="barre-nav">
+        <button id="accueil">accueil</button>
+        <img src="{{url_for('static', filename='img/logo_valo2.png')}}" alt="logo valorant" id="logo">
+    </div>
+    <h1 id="title">Actualité</h1>
+    <div id="main-content">
+        <p id="texte-actu">
+            🚀 Actu Majeure : Le Patch 13.00 & l'Acte 4 sont là !<br>
+C'est le gros morceau du moment. Riot Games a lancé l'Acte 4 avec une tonne de changements majeurs :<br>
+
+Buff massif des Sentinelles :<br> Cypher, Killjoy, Deadlock, Sage et Veto reçoivent de gros coups de pouce pour verrouiller les sites plus efficacement.<br>
+
+Initiateurs plus agressifs :<br> Réduction des temps de récupération (cooldowns) sur les compétences signatures de Sova, Fade, Skye, Breach et KAY/O.<br>
+
+Nouvelle carte en Compétitif :<br> La carte Summit, fraîchement dévoilée à la fin du Masters de Londres, intègre officiellement la rotation des cartes classées.<br>
+
+Nouveau mode temporaire "Retake" :<br>Un mode en 3v3 ultra dynamique sur un seul site avec Spike déjà posée, parfait pour s'entraîner à reprendre ou défendre un site sans l'économie classique.<br>
+
+🏆 Esport : Les yeux rivés sur l'Esports World Cup & le VCT<br>
+La scène compétitive mondiale est en ébullition :<br>
+
+Esports World Cup (Riyad) :<br> Le tournoi bat son plein. Les phases de poules viennent de faire d'immenses dégâts avec les éliminations surprises de grosses écuries comme Paper Rex (PRX) et Global Esports. La Karmine Corp reste quant à elle solide et s'est qualifiée pour la suite des playoffs à Paris.<br>
+
+En route vers le VCT Stage 2 :<br> Après le sacre de Leviatán lors du Masters de London en juin, les ligues régionales (Americas, EMEA avec la KC et Gentle Mates, Pacific, China) reprennent dès la mi-juillet. L'enjeu ? Se qualifier pour le tournoi ultime de l'année : le Valorant Champions 2026 qui aura lieu à Shanghai à l'automne.
+        </p>
+    </div>
+    <script src="{{url_for('static', filename='actu.js')}}"></script>
+</body>
+</html>

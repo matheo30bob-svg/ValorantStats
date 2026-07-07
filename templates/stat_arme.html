@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stats arme</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style-arme.css')}}">
+</head>
+<body>
+    <div id="barre-nav">
+         <img src="{{url_for('static', filename='img/logo_valo2.png')}}" alt="logo valorant" id="logo_valo">
+        <button id="accueil">accueil</button>
+    </div>
+    <h1 id="titre">Statistiques des armes</h1>
+    <div id="main_content">
+        <h2 id="ar">Fusil d'assaut:</h2>
+        <p id="vandal" class="fusis">
+            Vandal:<br>
+            Degats: tête = 160, corps = 40.
+        </p>
+        <p id="phanthom" class="fusis">
+            Phantom:<br>
+            Degats: tête = 140, corps = 35.
+        </p>
+        <p id="guard" class="fusis">
+            Guardiane:<br>
+            Degats: tête = 190, corps = 65.
+        </p>
+        <h2 id="pm">Pistoler Mitrailleur:</h2>
+        <p id="spectre" class="pm">
+            Spectre: <br>
+            Degats: tête = 78, corps = 26.
+        </p>
+        <p id="stinger" class="pm">
+            Stinger: <br>
+            Degats: tête = 67, corps = 27.
+        </p>
+        <h2 id="pis">Pistoler:</h2>
+        <p id="classique">
+            <div id="clas">
+            Classique:<br>
+            Degats: tête = 78, corps = 26.
+            </div>
+
+            <p id="bandit">
+            <div id="ban">
+            Classique:<br>
+            Degats: tête = 78, corps = 26.
+            </div>
+        <p id="shorty">
+            <div id="short">
+            Shorty:<br>
+            Degats: tête = 22, corps = 11.
+            </div>
+        <p id="frenzy">
+            <div id="frenz">
+            Frenzy:<br>
+            Degats: tête = 78, corps = 26.
+            </div>
+        <p id="ghost">
+            <div id="gho">
+            Ghost:<br>
+            Degats: tête = 105, corps = 30.
+            </div>
+        <p id="sherif">
+            <div id="sherf">
+            Sherif:<br>
+            Degats: tête = 130, corps = 35.
+            </div>
+        </p>
+         <div id="rectangle">
+            <img src="{{url_for('static', filename='img/pack_valo.jpg')}}" alt="pack valorant" id="pack">
+        </div>
+    </div>
+    <script src="{{url_for('static', filename='stats_arme.js')}}"></script>
+</body>
+</html>

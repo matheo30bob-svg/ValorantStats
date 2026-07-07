@@ -1,0 +1,237 @@
+body {
+    background-color: rgb(47, 46, 46);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px; /* Aligne le titre juste en dessous de la barre rouge */
+    margin-left: 40px;
+    color: aliceblue;
+}
+
+#barre_nav {
+    margin: 0;
+    background-color: crimson;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 45px;       /* Un poil plus haut pour respirer */
+    width: 100%;        /* 🔥 Prend tout l'écran en largeur, pas 5000px ! */
+    
+    /* 🔥 Les 3 lignes magiques pour aligner : */
+    display: flex;
+    justify-content: center; /* Aligne les boutons à droite de la barre */      /* Centre les boutons verticalement */
+    align-items: center;
+    gap: 30px;
+}
+
+.button-nav {
+    font-size: large;
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    height: 100%; /* Pour prendre toute la hauteur de la barre */
+}
+
+#monPanel {
+    margin-left: 40px;
+    margin-top: 15px;
+    height: 78px;
+    width: 120px;
+}
+
+.panel-cache {
+    display: none;
+}
+
+.panel-cache.ouvert {
+    position: relative;
+    bottom: 420px;
+    left: -182px;
+    display: block;
+    background-color: #616060;
+    padding: 15px;
+    border-radius: 8px;
+    z-index: 2000;
+}
+
+#btn1 {
+    font-size: large;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+}
+
+#btn2 {
+    cursor: pointer;
+    color: white;
+}
+
+
+#btnOption1 {
+    font-size: large;
+    font-weight: 600;
+    background-color: transparent;
+    color: aliceblue;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+#btnOption2 {
+    font-size: large;
+    font-weight: 600;
+    background-color: transparent;
+    color: aliceblue;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+#logo_valo {
+    position: absolute;
+    left: 0.2px;
+}
+
+#texte_presentation {
+    color: white;
+    font-size: large;
+    font-weight: 600;
+    text-align: center;
+}
+
+#barre-bas {
+    left: 0;
+    margin: 0;
+    position: fixed;
+    bottom: 0.2px;
+    background-color: crimson;
+    height: 45px;
+    width: 100%;
+}
+
+.resaux {
+    color: white;
+    font-weight: 600;
+}
+
+#footer {
+    position: fixed;
+    bottom: 8px;
+    right: 2px;
+}
+
+#footer2 {
+    position: fixed;
+    bottom: 0.2px;
+    left: 2px;
+}
+
+#createur_site {
+    position: relative;
+    bottom: 47px;
+    left: 52%;
+    font-size: large;
+    color: white;
+    font-weight: 600;
+}
+
+#gr {
+    position: relative;
+    bottom: 26px;
+    left: 43%;
+    font-size: large;
+    color: white;
+    font-weight: 600;
+}
+
+#Panelcrea {
+    margin-left: 40px;
+    margin-top: 15px;
+    height: 78px;
+    width: 120px;
+}
+
+.panel {
+    display: none;
+}
+
+.panel.open {
+    position: relative;
+    bottom: 418px;
+    left: -38px;
+    display: block;
+    background-color: #616060;
+    padding: 15px;
+    border-radius: 8px;
+    z-index: 2000;
+}
+
+#btnO1 {
+    font-size: large;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#btnO2 {
+    font-size: large;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#Panelactu {
+    margin-left: 40px;
+    margin-top: 15px;
+    height: 78px;
+    width: 120px;
+}
+
+.panelactu {
+    display: none;
+}
+
+.panelactu.ouvrir {
+    position: relative;
+    bottom: 410px;
+    left: 120px;
+    display: block;
+    background-color: #616060;
+    padding: 15px;
+    border-radius: 8px;
+    z-index: 2000;
+}
+
+#b1 {
+    font-size: large;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#b2 {
+    font-size: large;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+

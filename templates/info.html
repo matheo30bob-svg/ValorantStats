@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='info.css') }}">
+</head>
+<body>
+    <div id="barre-nav">
+        <button id="accueil">accueil</button>
+        <img src="{{url_for('static', filename='img/logo_valo2.png')}}" alt="logo valorant" id="logo">
+    </div>
+    </div>
+    <h1 id="title">Information</h1>
+    <div id="main-content">
+        <p id="texte-info">
+            🎮 Au cœur du Spike : Toute l'actu Valorant<br>
+            <br>
+Bienvenue sur votre flux d'informations 100 % dédié à Valorant ! Que vous soyez un moustachu de la file Classée ou un joueur occasionnel, c'est ici que vous trouverez tout ce qu'il faut pour rester au top de la meta.<br>
+
+Ne manquez aucune info cruciale pour vos prochaines parties :<br>
+
+Patch Notes & Équilibrages : <br>Décryptage des buffs, nerfs et ajustements des agents et des armes.<br>
+
+Guides & Meta : <br>Les meilleures compositions, les line-ups de line-up Larrys et les stratégies du moment.<br>
+
+Esport & VCT : <br>>Suivez les performances des meilleures équipes mondiales, les transferts et les résultats des tournois majeurs.<br>
+
+Leaks & Cosmétiques : Un aperçu exclusif des prochains skins, des nouveaux agents et des futures cartes.<br>
+        </p>
+    </div>
+    <script src="{{url_for('static', filename='info.js')}}"></script>
+</body>
+</html>

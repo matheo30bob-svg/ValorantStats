@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personnage</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style_perso.css')}}">
+</head>
+<body>
+    <div id="barre">
+        <div id="image">
+            <img src="{{url_for('static', filename='img/logo_valo2.png')}}" alt="" id="logo_valo">
+        </div>
+        <button id="btn01">Acueille</button>
+        <div id="logo">
+    </div>
+    </div>
+    <div id="titre">
+    <h1>Personnage</h1>
+    </div>
+    <div id="main-zone">
+        <img src="{{url_for('static', filename='img/jet_valo.jpg')}}" alt="jet valorant" id="duel">
+        <h2 id="dueliste">Dueliste:</h2>
+        <h2 id="titre3">Smokeur:</h2>
+        <p id="texte_dueliste">
+            JettCourant Ascendant (Q) :<br>
+             Coût augmenté ($200 \rightarrow 250$ Crédits).<br>
+             Vent Arrière (E) : La fenêtre d'activation après <br>avoir enclenché la compétence est réduite de 10 à 8 secondes.<br>
+              On veut que vos dashs soient plus intentionnels.<br>
+              ReynaŒillade (C) : La portée de la lorgnette <br>(l'aveuglement) est légèrement réduite.<br>
+              Rejet (E) : La vitesse de déplacement pendant <br>l'intangibilité est augmentée de 15%. <br>
+              Reyna pourra se repositionner plus efficacement après un duel réussi.<br>
+              NeonVoie Rapide (C) : Les murs électriques infligent désormais de légers<br> dégâts aux ennemis qui les traversent (6 PV/s).<br>
+              Vitesse Folle (E) : Précision des tirs en glissade légèrement améliorée.<br>
+              IsoContingence (C) : Le bouclier d'énergie avance 10% plus vite pour <br>mieux accompagner sa prise de ligne.
+        </p>
+        <img src="{{url_for('static', filename='img/omen2.jpeg')}}" alt=" image d'omen" id="smokeur">   
+        <p id="texte_omen">
+            OmenVoile Sombre (E) : Le temps de recharge de la fumée augmente de 30 à 35 secondes.<br>
+            Paranoïa (A) : Coût réduit ($250 \rightarrow 200$ Crédits) pour encourager son utilisation en combo.<br>
+            CloveRuse Dorée (E) : La durée des fumées après sa mort est réduite de 2 secondes.<br>
+             Clove reste forte, mais doit être punie plus distinctement si elle tombe trop tôt.<br>
+             BrimstoneFrappe Orbitale (X) : Rayon de l'ultime légèrement agrandi (+5%) pour mieux <br>
+             déloger les défenseurs sur les points encombrés.<br>
+             ViperÉcran Toxique (E) : Temps de réactivation après désactivation réduit de 8 à 6 secondes. <br>
+             Plus de flexibilité pour feinter les attaques.
+        </p> 
+        <img src="{{url_for('static', filename='img/cypher.jpeg')}}" alt="cypher" id="sentinel">
+        <h2 id="titre4">Sentinel:</h2>  
+        <p id="texte_sentinel">
+            CypherFil de Détente (C) : Le temps de réactivation du fil <br>après avoir révélé un ennemi est augmenté de 1 à 1,5 seconde,<br>
+             donnant plus de temps aux attaquants pour le détruire.<br>
+             KilljoyTourelle (E) : PV augmentés ($100 \rightarrow 125$). <br>
+             En contrepartie, l'angle de vision passe de 180° à 150°.<br>
+              Elle est plus solide, mais plus facile à surprendre de flanc.<br>
+              DeadlockDisque de Gravitation (C) : Le rayon de la zone de capture est augmenté de 10%. <br>
+              Les ennemis piégés subissent désormais un malus de précision de premier tir.<br>
+              SageOrbe de Barrière (C) : Le mur se solidifie 0,5 seconde plus vite. <br>
+              Idéal pour stopper net les rushs agressifs des Duellistes.
+        </p>  
+        <img src="{{url_for('static', filename='img/sage.jpeg')}}" alt="sage valorant" id="sage">
+        <h2 id="titre5">Initiateur:</h2>
+        <p id="initiateur">
+            SovaFlèche de Reconnaissance (E) : Le premier scan se déclenche 0,2 seconde plus rapidement après l'impact.<br>
+             Moins de temps pour que les ennemis la détruisent par réflexe.<br>
+             FadeRôdeur (C) : Les PV du Rôdeur sont augmentés ($60 \rightarrow 75$).<br>
+              Sa trajectoire en ligne droite est désormais légèrement plus rapide si une piste de terreur est active.<br>
+              GekkoAlizé (E) / Globule (C) / Vert-de-gris (A) : Le temps d'attente pour ramasser les créatures au sol passe de 1 à 1,5 <br>
+              seconde.<br>
+               Gekko doit s'exposer un peu plus pour récupérer ses compétences.<br>
+               BreachPoint Flash (Q) : Nombre de charges maximum augmenté de 2 à 3, mais la durée de l'aveuglement est réduite de <br>
+               2 à 1,6 seconde.<br>
+                Plus de chaos, mais moins punitif sur une seule flash. 
+        </p>
+    </div>
+    <div id="barre_bas">
+
+    </div>
+    <footer>
+
+    </footer>
+    <script src="{{url_for('static', filename='style_perso.js')}}"></script>
+</body>
+</html>
